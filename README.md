@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/bulwark`](https://github.com/Unskilled0ne/hardening-labs/tree/main/bulwark) with its full history. This repository is archived.
+
 # bulwark
 
 **Infrastructure-as-code policy gates, proven to tell secure Terraform from insecure.**
